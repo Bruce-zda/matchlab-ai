@@ -4,30 +4,6 @@
   "skipped": 0,
   "details": [
     {
-      "league": "Serie A",
-      "home": "US Lecce",
-      "away": "Atalanta BC",
-      "kickoff_utc": "2026-11-30T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "Cagliari Calcio",
-      "away": "AC Milan",
-      "kickoff_utc": "2026-11-30T19:45:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "Getafe CF",
-      "kickoff_utc": "2026-11-30T20:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
       "league": "Premier League",
       "home": "Coventry City FC",
       "away": "Ipswich Town FC",
@@ -132,17 +108,17 @@
       "models": 0
     },
     {
-      "league": "Ligue 1",
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain FC",
+      "league": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "AS Roma",
       "kickoff_utc": "2026-12-04T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Serie A",
-      "home": "Bologna FC 1909",
-      "away": "AS Roma",
+      "league": "Ligue 1",
+      "home": "Toulouse FC",
+      "away": "Paris Saint-Germain FC",
       "kickoff_utc": "2026-12-04T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -276,17 +252,17 @@
       "models": 0
     },
     {
-      "league": "La Liga",
-      "home": "Villarreal CF",
-      "away": "Real Sociedad de F\u00fatbol",
+      "league": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "SV Werder Bremen",
       "kickoff_utc": "2026-12-05T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "SV Werder Bremen",
+      "league": "La Liga",
+      "home": "Villarreal CF",
+      "away": "Real Sociedad de F\u00fatbol",
       "kickoff_utc": "2026-12-05T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -296,22 +272,6 @@
       "home": "Nottingham Forest FC",
       "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Racing Club de Lens",
-      "away": "Le Havre AC",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Le Mans FC",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -340,10 +300,18 @@
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Brentford FC",
-      "away": "Manchester City FC",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "league": "Ligue 1",
+      "home": "Racing Club de Lens",
+      "away": "Le Havre AC",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Paris FC",
+      "away": "Le Mans FC",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -351,6 +319,14 @@
       "league": "La Liga",
       "home": "FC Barcelona",
       "away": "RC Celta de Vigo",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Brentford FC",
+      "away": "Manchester City FC",
       "kickoff_utc": "2026-12-05T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -368,6 +344,14 @@
       "home": "CA Osasuna",
       "away": "Elche CF",
       "kickoff_utc": "2026-12-06T13:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Serie A",
+      "home": "SS Lazio",
+      "away": "Atalanta BC",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -391,14 +375,6 @@
       "league": "Ligue 1",
       "home": "ES Troyes AC",
       "away": "Olympique Lyonnais",
-      "kickoff_utc": "2026-12-06T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "SS Lazio",
-      "away": "Atalanta BC",
       "kickoff_utc": "2026-12-06T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -482,7 +458,31 @@
       "kickoff_utc": "2026-12-06T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-12-07T17:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Serie A",
+      "home": "ACF Fiorentina",
+      "away": "Cagliari Calcio",
+      "kickoff_utc": "2026-12-07T19:45:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "La Liga",
+      "home": "Sevilla FC",
+      "away": "M\u00e1laga CF",
+      "kickoff_utc": "2026-12-07T20:00:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-11-30T12:04:39.466504+00:00"
+  "collected_at_utc": "2026-12-01T07:41:26.461202+00:00"
 }
