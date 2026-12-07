@@ -1,6 +1,6 @@
 {
-  "fixture_count": 29,
-  "covered": 29,
+  "fixture_count": 48,
+  "covered": 48,
   "skipped": 0,
   "details": [
     {
@@ -44,17 +44,17 @@
       "models": 0
     },
     {
-      "league": "Serie A",
-      "home": "Udinese Calcio",
-      "away": "Frosinone Calcio",
+      "league": "Ligue 1",
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
       "kickoff_utc": "2026-12-11T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Ligue 1",
-      "home": "AJ Auxerre",
-      "away": "Toulouse FC",
+      "league": "Serie A",
+      "home": "Udinese Calcio",
+      "away": "Frosinone Calcio",
       "kickoff_utc": "2026-12-11T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -85,22 +85,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "SC Paderborn 07",
-      "away": "SV 07 Elversberg",
-      "kickoff_utc": "2026-12-12T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Borussia Dortmund",
-      "away": "FC Augsburg",
-      "kickoff_utc": "2026-12-12T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
       "home": "1. FC K\u00f6ln",
       "away": "RB Leipzig",
       "kickoff_utc": "2026-12-12T14:30:00+00:00",
@@ -116,9 +100,25 @@
       "models": 0
     },
     {
+      "league": "Bundesliga",
+      "home": "SC Paderborn 07",
+      "away": "SV 07 Elversberg",
+      "kickoff_utc": "2026-12-12T14:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "kickoff_utc": "2026-12-12T14:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
       "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Leeds United FC",
+      "home": "Ipswich Town FC",
+      "away": "Newcastle United FC",
       "kickoff_utc": "2026-12-12T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -133,8 +133,8 @@
     },
     {
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Newcastle United FC",
+      "home": "Liverpool FC",
+      "away": "Leeds United FC",
       "kickoff_utc": "2026-12-12T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -164,17 +164,17 @@
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Manchester City FC",
-      "away": "Chelsea FC",
+      "league": "Bundesliga",
+      "home": "Borussia M\u00f6nchengladbach",
+      "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-12-12T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Bundesliga",
-      "home": "Borussia M\u00f6nchengladbach",
-      "away": "Eintracht Frankfurt",
+      "league": "Premier League",
+      "home": "Manchester City FC",
+      "away": "Chelsea FC",
       "kickoff_utc": "2026-12-12T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -184,6 +184,22 @@
       "home": "M\u00e1laga CF",
       "away": "FC Barcelona",
       "kickoff_utc": "2026-12-12T17:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Ligue 1",
+      "home": "OGC Nice",
+      "away": "Racing Club de Lens",
+      "kickoff_utc": "2026-12-12T19:45:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Angers SCO",
+      "away": "RC Strasbourg Alsace",
+      "kickoff_utc": "2026-12-12T19:45:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -205,22 +221,6 @@
     },
     {
       "league": "Ligue 1",
-      "home": "OGC Nice",
-      "away": "Racing Club de Lens",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Angers SCO",
-      "away": "RC Strasbourg Alsace",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Ligue 1",
       "home": "Stade Brestois 29",
       "away": "ES Troyes AC",
       "kickoff_utc": "2026-12-12T19:45:00+00:00",
@@ -234,7 +234,159 @@
       "kickoff_utc": "2026-12-12T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Serie A",
+      "home": "SS Lazio",
+      "away": "AS Roma",
+      "kickoff_utc": "2026-12-13T11:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "La Liga",
+      "home": "Club Atl\u00e9tico de Madrid",
+      "away": "Valencia CF",
+      "kickoff_utc": "2026-12-13T13:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Ligue 1",
+      "home": "FC Lorient",
+      "away": "Lille OSC",
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Nottingham Forest FC",
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Arsenal FC",
+      "away": "AFC Bournemouth",
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Everton FC",
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Serie A",
+      "home": "FC Internazionale Milano",
+      "away": "Torino FC",
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FSV Mainz 05",
+      "away": "SC Freiburg",
+      "kickoff_utc": "2026-12-13T14:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "La Liga",
+      "home": "RC Deportivo La Coru\u00f1a",
+      "away": "Athletic Club",
+      "kickoff_utc": "2026-12-13T15:15:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Stade Rennais FC 1901",
+      "away": "AS Monaco FC",
+      "kickoff_utc": "2026-12-13T16:15:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Aston Villa FC",
+      "kickoff_utc": "2026-12-13T16:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Bundesliga",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "FC Bayern M\u00fcnchen",
+      "kickoff_utc": "2026-12-13T16:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Serie A",
+      "home": "Parma Calcio 1913",
+      "away": "ACF Fiorentina",
+      "kickoff_utc": "2026-12-13T17:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Sociedad de F\u00fatbol",
+      "away": "Getafe CF",
+      "kickoff_utc": "2026-12-13T17:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Bundesliga",
+      "home": "SV Werder Bremen",
+      "away": "Bayer 04 Leverkusen",
+      "kickoff_utc": "2026-12-13T18:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Manchester United FC",
+      "kickoff_utc": "2026-12-13T19:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Serie A",
+      "home": "SSC Napoli",
+      "away": "AC Milan",
+      "kickoff_utc": "2026-12-13T19:45:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Olympique Lyonnais",
+      "away": "Olympique de Marseille",
+      "kickoff_utc": "2026-12-13T19:45:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Madrid CF",
+      "away": "CA Osasuna",
+      "kickoff_utc": "2026-12-13T20:00:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-12-06T23:16:26.155053+00:00"
+  "collected_at_utc": "2026-12-07T16:53:30.212539+00:00"
 }
