@@ -61,14 +61,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC K\u00f6ln",
-      "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
       "kickoff_utc": "2026-12-19T14:30:00+00:00",
@@ -79,6 +71,14 @@
       "league": "Bundesliga",
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC K\u00f6ln",
       "kickoff_utc": "2026-12-19T14:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -124,17 +124,17 @@
       "models": 0
     },
     {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
+      "league": "Premier League",
+      "home": "Liverpool FC",
+      "away": "Tottenham Hotspur FC",
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
+      "league": "Bundesliga",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -300,21 +300,21 @@
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "kickoff_utc": "2026-12-21T20:00:00+00:00",
-      "status": "recorded",
-      "models": 4
-    },
-    {
       "league": "La Liga",
       "home": "Athletic Club",
       "away": "Real Betis Balompi\u00e9",
       "kickoff_utc": "2026-12-21T20:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "kickoff_utc": "2026-12-21T20:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-16T01:03:19.700476+00:00"
+  "collected_at_utc": "2026-12-16T15:55:33.714861+00:00"
 }
