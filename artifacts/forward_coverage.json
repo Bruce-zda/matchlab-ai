@@ -1,6 +1,6 @@
 {
-  "fixture_count": 39,
-  "covered": 39,
+  "fixture_count": 38,
+  "covered": 38,
   "skipped": 0,
   "details": [
     {
@@ -85,6 +85,14 @@
     },
     {
       "league": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City FC",
+      "kickoff_utc": "2026-12-19T15:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
       "home": "Manchester City FC",
       "away": "Hull City AFC",
       "kickoff_utc": "2026-12-19T15:00:00+00:00",
@@ -95,14 +103,6 @@
       "league": "Premier League",
       "home": "Leeds United FC",
       "away": "Fulham FC",
-      "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City FC",
       "kickoff_utc": "2026-12-19T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -180,6 +180,14 @@
       "models": 0
     },
     {
+      "league": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
       "league": "Serie A",
       "home": "Venezia FC",
       "away": "AC Monza",
@@ -191,14 +199,6 @@
       "league": "Premier League",
       "home": "Sunderland AFC",
       "away": "Crystal Palace FC",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -268,14 +268,6 @@
       "models": 0
     },
     {
-      "league": "La Liga",
-      "home": "Getafe CF",
-      "away": "Levante UD",
-      "kickoff_utc": "2026-12-20T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
       "league": "Bundesliga",
       "home": "FC Schalke 04",
       "away": "Borussia M\u00f6nchengladbach",
@@ -316,5 +308,5 @@
       "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-16T23:24:49.431045+00:00"
+  "collected_at_utc": "2026-12-17T11:36:57.017398+00:00"
 }
