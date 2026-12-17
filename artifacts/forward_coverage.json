@@ -1,6 +1,6 @@
 {
-  "fixture_count": 38,
-  "covered": 38,
+  "fixture_count": 39,
+  "covered": 39,
   "skipped": 0,
   "details": [
     {
@@ -53,16 +53,8 @@
     },
     {
       "league": "Bundesliga",
-      "home": "SV 07 Elversberg",
-      "away": "Hamburger SV",
-      "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-12-19T14:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -77,8 +69,16 @@
     },
     {
       "league": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Eintracht Frankfurt",
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Bundesliga",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
       "kickoff_utc": "2026-12-19T14:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -124,14 +124,6 @@
       "models": 0
     },
     {
-      "league": "La Liga",
-      "home": "CA Osasuna",
-      "away": "Villarreal CF",
-      "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
       "league": "Premier League",
       "home": "Liverpool FC",
       "away": "Tottenham Hotspur FC",
@@ -143,6 +135,14 @@
       "league": "Bundesliga",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
+      "kickoff_utc": "2026-12-19T17:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "La Liga",
+      "home": "CA Osasuna",
+      "away": "Villarreal CF",
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -181,16 +181,16 @@
     },
     {
       "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
       "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -205,16 +205,16 @@
     },
     {
       "league": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
       "league": "Serie A",
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
+      "home": "Venezia FC",
+      "away": "AC Monza",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -236,17 +236,17 @@
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
+      "league": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "TSG 1899 Hoffenheim",
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "TSG 1899 Hoffenheim",
+      "league": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -256,6 +256,14 @@
       "home": "Genoa CFC",
       "away": "Udinese Calcio",
       "kickoff_utc": "2026-12-20T17:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "La Liga",
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -308,5 +316,5 @@
       "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-17T11:36:57.017398+00:00"
+  "collected_at_utc": "2026-12-17T21:09:08.618429+00:00"
 }
