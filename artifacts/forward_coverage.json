@@ -1,56 +1,8 @@
 {
-  "fixture_count": 25,
-  "covered": 25,
+  "fixture_count": 19,
+  "covered": 19,
   "skipped": 0,
   "details": [
-    {
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Como 1907",
-      "kickoff_utc": "2026-12-19T17:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "CA Osasuna",
-      "away": "Villarreal CF",
-      "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "AS Roma",
-      "away": "Juventus FC",
-      "kickoff_utc": "2026-12-19T19:45:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "FC Barcelona",
-      "away": "Real Sociedad de F\u00fatbol",
-      "kickoff_utc": "2026-12-19T20:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
     {
       "league": "Serie A",
       "home": "ACF Fiorentina",
@@ -64,14 +16,6 @@
       "home": "Rayo Vallecano de Madrid",
       "away": "M\u00e1laga CF",
       "kickoff_utc": "2026-12-20T13:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -93,8 +37,8 @@
     },
     {
       "league": "Serie A",
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
+      "home": "Venezia FC",
+      "away": "AC Monza",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -103,6 +47,14 @@
       "league": "Premier League",
       "home": "Nottingham Forest FC",
       "away": "Everton FC",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Serie A",
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -204,5 +156,5 @@
       "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-19T15:50:41.877731+00:00"
+  "collected_at_utc": "2026-12-19T20:12:39.241278+00:00"
 }
