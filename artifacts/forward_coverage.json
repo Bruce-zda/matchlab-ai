@@ -1,96 +1,8 @@
 {
-  "fixture_count": 36,
-  "covered": 36,
+  "fixture_count": 25,
+  "covered": 25,
   "skipped": 0,
   "details": [
-    {
-      "league": "Premier League",
-      "home": "Brentford FC",
-      "away": "Newcastle United FC",
-      "kickoff_utc": "2026-12-19T12:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "Sevilla FC",
-      "away": "Real Racing Club de Santander",
-      "kickoff_utc": "2026-12-19T13:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "US Sassuolo Calcio",
-      "away": "Parma Calcio 1913",
-      "kickoff_utc": "2026-12-19T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC K\u00f6ln",
-      "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SV 07 Elversberg",
-      "away": "Hamburger SV",
-      "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Manchester City FC",
-      "away": "Hull City AFC",
-      "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Leeds United FC",
-      "away": "Fulham FC",
-      "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "AFC Bournemouth",
-      "away": "Coventry City FC",
-      "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "Valencia CF",
-      "away": "RCD Espanyol de Barcelona",
-      "kickoff_utc": "2026-12-19T15:15:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
     {
       "league": "Serie A",
       "home": "AC Milan",
@@ -180,17 +92,17 @@
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
+      "league": "Serie A",
+      "home": "Torino FC",
+      "away": "Cagliari Calcio",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Serie A",
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
+      "league": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Everton FC",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -212,17 +124,17 @@
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
+      "league": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "TSG 1899 Hoffenheim",
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "TSG 1899 Hoffenheim",
+      "league": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Manchester United FC",
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -292,5 +204,5 @@
       "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-19T10:39:59.001855+00:00"
+  "collected_at_utc": "2026-12-19T15:50:41.877731+00:00"
 }
