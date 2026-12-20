@@ -1,6 +1,6 @@
 {
-  "fixture_count": 19,
-  "covered": 19,
+  "fixture_count": 26,
+  "covered": 26,
   "skipped": 0,
   "details": [
     {
@@ -16,22 +16,6 @@
       "home": "Rayo Vallecano de Madrid",
       "away": "M\u00e1laga CF",
       "kickoff_utc": "2026-12-20T13:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -52,9 +36,25 @@
       "models": 0
     },
     {
+      "league": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Crystal Palace FC",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
       "league": "Serie A",
       "home": "Torino FC",
       "away": "Cagliari Calcio",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Ipswich Town FC",
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -154,7 +154,63 @@
       "kickoff_utc": "2026-12-21T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Aston Villa FC",
+      "away": "Leeds United FC",
+      "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Hull City AFC",
+      "away": "Liverpool FC",
+      "kickoff_utc": "2026-12-26T17:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Manchester City FC",
+      "kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-12-19T20:12:39.241278+00:00"
+  "collected_at_utc": "2026-12-20T10:44:16.479022+00:00"
 }
