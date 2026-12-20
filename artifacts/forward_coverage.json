@@ -1,80 +1,8 @@
 {
-  "fixture_count": 26,
-  "covered": 26,
+  "fixture_count": 17,
+  "covered": 17,
   "skipped": 0,
   "details": [
-    {
-      "league": "Serie A",
-      "home": "ACF Fiorentina",
-      "away": "Bologna FC 1909",
-      "kickoff_utc": "2026-12-20T11:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "M\u00e1laga CF",
-      "kickoff_utc": "2026-12-20T13:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Serie A",
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "kickoff_utc": "2026-12-20T14:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "RC Celta de Vigo",
-      "away": "Club Atl\u00e9tico de Madrid",
-      "kickoff_utc": "2026-12-20T15:15:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
     {
       "league": "Bundesliga",
       "home": "1. FC Union Berlin",
@@ -160,57 +88,57 @@
       "home": "Aston Villa FC",
       "away": "Leeds United FC",
       "kickoff_utc": "2026-12-26T12:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Tottenham Hotspur FC",
       "away": "AFC Bournemouth",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Ipswich Town FC",
       "away": "Brentford FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Fulham FC",
       "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Everton FC",
       "away": "Sunderland AFC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Hull City AFC",
       "away": "Liverpool FC",
       "kickoff_utc": "2026-12-26T17:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Newcastle United FC",
       "away": "Manchester City FC",
       "kickoff_utc": "2026-12-26T20:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-20T10:44:16.479022+00:00"
+  "collected_at_utc": "2026-12-20T16:04:36.001213+00:00"
 }
