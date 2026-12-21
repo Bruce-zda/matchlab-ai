@@ -1,29 +1,29 @@
 {
-  "fixture_count": 12,
-  "covered": 12,
+  "fixture_count": 10,
+  "covered": 10,
   "skipped": 0,
   "details": [
-    {
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "kickoff_utc": "2026-12-21T20:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "La Liga",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompi\u00e9",
-      "kickoff_utc": "2026-12-21T20:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
     {
       "league": "Premier League",
       "home": "Aston Villa FC",
       "away": "Leeds United FC",
       "kickoff_utc": "2026-12-26T12:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Everton FC",
+      "away": "Sunderland AFC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
@@ -39,22 +39,6 @@
       "league": "Premier League",
       "home": "Tottenham Hotspur FC",
       "away": "AFC Bournemouth",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Everton FC",
-      "away": "Sunderland AFC",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -80,25 +64,25 @@
       "home": "Coventry City FC",
       "away": "Chelsea FC",
       "kickoff_utc": "2026-12-27T14:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Manchester United FC",
       "away": "Nottingham Forest FC",
       "kickoff_utc": "2026-12-27T16:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Crystal Palace FC",
       "away": "Arsenal FC",
       "kickoff_utc": "2026-12-27T19:00:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-21T12:52:40.774979+00:00"
+  "collected_at_utc": "2026-12-21T23:31:17.425800+00:00"
 }
