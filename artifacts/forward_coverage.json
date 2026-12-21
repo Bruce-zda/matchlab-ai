@@ -1,20 +1,20 @@
 {
-  "fixture_count": 9,
-  "covered": 9,
+  "fixture_count": 12,
+  "covered": 12,
   "skipped": 0,
   "details": [
     {
-      "league": "La Liga",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompi\u00e9",
+      "league": "Premier League",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
       "kickoff_utc": "2026-12-21T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
+      "league": "La Liga",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompi\u00e9",
       "kickoff_utc": "2026-12-21T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -29,16 +29,16 @@
     },
     {
       "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -74,7 +74,31 @@
       "kickoff_utc": "2026-12-26T20:00:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "kickoff_utc": "2026-12-27T14:00:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "kickoff_utc": "2026-12-27T16:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "kickoff_utc": "2026-12-27T19:00:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-12-20T20:33:17.782426+00:00"
+  "collected_at_utc": "2026-12-21T12:52:40.774979+00:00"
 }
