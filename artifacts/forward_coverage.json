@@ -13,14 +13,6 @@
     },
     {
       "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
       "home": "Everton FC",
       "away": "Sunderland AFC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
@@ -39,6 +31,14 @@
       "league": "Premier League",
       "home": "Tottenham Hotspur FC",
       "away": "AFC Bournemouth",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -84,5 +84,5 @@
       "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-21T23:31:17.425800+00:00"
+  "collected_at_utc": "2026-12-22T12:35:01.747575+00:00"
 }
