@@ -1,6 +1,6 @@
 {
-  "fixture_count": 10,
-  "covered": 10,
+  "fixture_count": 13,
+  "covered": 13,
   "skipped": 0,
   "details": [
     {
@@ -82,7 +82,31 @@
       "kickoff_utc": "2026-12-27T19:00:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "kickoff_utc": "2026-12-29T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "kickoff_utc": "2026-12-29T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "kickoff_utc": "2026-12-29T20:15:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-12-22T21:52:56.879839+00:00"
+  "collected_at_utc": "2026-12-23T12:11:27.622804+00:00"
 }
