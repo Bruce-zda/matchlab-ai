@@ -88,25 +88,25 @@
       "home": "Hull City AFC",
       "away": "Leeds United FC",
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Tottenham Hotspur FC",
       "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Everton FC",
       "away": "Manchester City FC",
       "kickoff_utc": "2026-12-29T20:15:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-23T12:11:27.622804+00:00"
+  "collected_at_utc": "2026-12-23T21:54:27.549835+00:00"
 }
