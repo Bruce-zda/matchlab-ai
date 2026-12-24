@@ -13,8 +13,16 @@
     },
     {
       "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -29,16 +37,8 @@
     },
     {
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -85,16 +85,16 @@
     },
     {
       "league": "Premier League",
-      "home": "Hull City AFC",
-      "away": "Leeds United FC",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
       "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "Brighton & Hove Albion FC",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -109,60 +109,60 @@
     },
     {
       "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Arsenal FC",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
-    },
-    {
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Nottingham Forest FC",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
-    },
-    {
-      "league": "Premier League",
       "home": "Crystal Palace FC",
       "away": "AFC Bournemouth",
       "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Manchester United FC",
       "away": "Sunderland AFC",
       "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Coventry City FC",
       "away": "Brentford FC",
       "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Ipswich Town FC",
       "away": "Chelsea FC",
       "kickoff_utc": "2026-12-30T20:15:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Aston Villa FC",
       "away": "Liverpool FC",
       "kickoff_utc": "2026-12-30T20:15:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-24T12:19:45.673902+00:00"
+  "collected_at_utc": "2026-12-24T21:57:21.844581+00:00"
 }
