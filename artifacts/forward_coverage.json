@@ -1,6 +1,6 @@
 {
-  "fixture_count": 13,
-  "covered": 13,
+  "fixture_count": 20,
+  "covered": 20,
   "skipped": 0,
   "details": [
     {
@@ -21,14 +21,6 @@
     },
     {
       "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
-      "kickoff_utc": "2026-12-26T15:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
       "home": "Everton FC",
       "away": "Sunderland AFC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
@@ -39,6 +31,14 @@
       "league": "Premier League",
       "home": "Ipswich Town FC",
       "away": "Brentford FC",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -106,7 +106,63 @@
       "kickoff_utc": "2026-12-29T20:15:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "status": "recorded",
+      "models": 4
+    },
+    {
+      "league": "Premier League",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-12-23T21:54:27.549835+00:00"
+  "collected_at_utc": "2026-12-24T12:19:45.673902+00:00"
 }
