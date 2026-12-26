@@ -1,6 +1,6 @@
 {
-  "fixture_count": 20,
-  "covered": 20,
+  "fixture_count": 21,
+  "covered": 21,
   "skipped": 0,
   "details": [
     {
@@ -13,8 +13,8 @@
     },
     {
       "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -37,8 +37,8 @@
     },
     {
       "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -85,16 +85,16 @@
     },
     {
       "league": "Premier League",
-      "home": "Hull City AFC",
-      "away": "Leeds United FC",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
       "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "Brighton & Hove Albion FC",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -109,8 +109,8 @@
     },
     {
       "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Arsenal FC",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
       "kickoff_utc": "2026-12-30T19:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -141,8 +141,8 @@
     },
     {
       "league": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "AFC Bournemouth",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
       "kickoff_utc": "2026-12-30T19:30:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -162,7 +162,15 @@
       "kickoff_utc": "2026-12-30T20:15:00+00:00",
       "status": "already_recorded",
       "models": 0
+    },
+    {
+      "league": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "status": "recorded",
+      "models": 4
     }
   ],
-  "collected_at_utc": "2026-12-25T21:55:30.429981+00:00"
+  "collected_at_utc": "2026-12-26T11:36:33.237003+00:00"
 }
