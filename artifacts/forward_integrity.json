@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "record_count": 1524,
-  "sha256": "6447ee4da9196785c38e65f112cb178e346294b9e1cdacc2cb0b986045288347",
+  "record_count": 1556,
+  "sha256": "e92217dcd7366b87ee617018816fd6e540e498c9a30f4985e07f75361feab33e",
   "scope": "complete_ordered_forecast_records",
   "note": "Verify against the forecast ledger in the same Git commit; Git commit history supplies publication evidence."
 }
