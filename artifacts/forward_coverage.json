@@ -1,64 +1,8 @@
 {
-  "fixture_count": 54,
-  "covered": 54,
+  "fixture_count": 47,
+  "covered": 47,
   "skipped": 0,
   "details": [
-    {
-      "league": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "AFC Bournemouth",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Manchester United FC",
-      "away": "Sunderland AFC",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Arsenal FC",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Coventry City FC",
-      "away": "Brentford FC",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Nottingham Forest FC",
-      "kickoff_utc": "2026-12-30T19:30:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Aston Villa FC",
-      "away": "Liverpool FC",
-      "kickoff_utc": "2026-12-30T20:15:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
-      "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Chelsea FC",
-      "kickoff_utc": "2026-12-30T20:15:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
     {
       "league": "Premier League",
       "home": "Leeds United FC",
@@ -252,14 +196,6 @@
       "models": 0
     },
     {
-      "league": "Ligue 1",
-      "home": "Le Mans FC",
-      "away": "Olympique Lyonnais",
-      "kickoff_utc": "2027-01-03T14:00:00+00:00",
-      "status": "already_recorded",
-      "models": 0
-    },
-    {
       "league": "Serie A",
       "home": "Udinese Calcio",
       "away": "Atalanta BC",
@@ -268,9 +204,9 @@
       "models": 0
     },
     {
-      "league": "Serie A",
-      "home": "Como 1907",
-      "away": "US Lecce",
+      "league": "Ligue 1",
+      "home": "Le Mans FC",
+      "away": "Olympique Lyonnais",
       "kickoff_utc": "2027-01-03T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -279,6 +215,14 @@
       "league": "Premier League",
       "home": "Chelsea FC",
       "away": "Newcastle United FC",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "status": "already_recorded",
+      "models": 0
+    },
+    {
+      "league": "Serie A",
+      "home": "Como 1907",
+      "away": "US Lecce",
       "kickoff_utc": "2027-01-03T14:00:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -293,16 +237,16 @@
     },
     {
       "league": "Ligue 1",
-      "home": "Paris FC",
-      "away": "Le Havre AC",
+      "home": "Lille OSC",
+      "away": "RC Strasbourg Alsace",
       "kickoff_utc": "2027-01-03T16:15:00+00:00",
       "status": "already_recorded",
       "models": 0
     },
     {
       "league": "Ligue 1",
-      "home": "Lille OSC",
-      "away": "RC Strasbourg Alsace",
+      "home": "Paris FC",
+      "away": "Le Havre AC",
       "kickoff_utc": "2027-01-03T16:15:00+00:00",
       "status": "already_recorded",
       "models": 0
@@ -376,65 +320,65 @@
       "home": "Venezia FC",
       "away": "AS Roma",
       "kickoff_utc": "2027-01-05T17:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Serie A",
       "home": "Genoa CFC",
       "away": "AC Monza",
       "kickoff_utc": "2027-01-05T17:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Brighton & Hove Albion FC",
       "away": "AFC Bournemouth",
       "kickoff_utc": "2027-01-05T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Everton FC",
       "away": "Aston Villa FC",
       "kickoff_utc": "2027-01-05T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Arsenal FC",
       "away": "Brentford FC",
       "kickoff_utc": "2027-01-05T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Nottingham Forest FC",
       "away": "Hull City AFC",
       "kickoff_utc": "2027-01-05T19:30:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Serie A",
       "home": "AC Milan",
       "away": "ACF Fiorentina",
       "kickoff_utc": "2027-01-05T19:45:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     },
     {
       "league": "Premier League",
       "home": "Sunderland AFC",
       "away": "Liverpool FC",
       "kickoff_utc": "2027-01-05T20:15:00+00:00",
-      "status": "recorded",
-      "models": 4
+      "status": "already_recorded",
+      "models": 0
     }
   ],
-  "collected_at_utc": "2026-12-30T12:45:24.849108+00:00"
+  "collected_at_utc": "2026-12-30T23:53:11.551730+00:00"
 }
