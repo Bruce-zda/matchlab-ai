@@ -307930,5 +307930,1885 @@
     },
     "screen_policy_version": "intelligence_selection.screen_outlook_default_80pct_10pct_spread",
     "snapshot_id": "8171f39b67d1626ed6023855"
+  },
+  {
+    "league": "Bundesliga",
+    "home": "Borussia Dortmund",
+    "away": "1. FSV Mainz 05",
+    "kickoff_utc": "2027-01-08T19:30:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "Dixon-Coles",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 565908,
+    "p_home": 0.6386497560420891,
+    "p_draw": 0.21329423959075183,
+    "p_away": 0.14805600436715913,
+    "expected_goals": {
+      "home": 2.1356652865048655,
+      "away": 0.9444971755272005
+    },
+    "historical_context": {
+      "source": "historical league results used for training",
+      "home": {
+        "matches": [
+          {
+            "date": "2026-04-11",
+            "opponent": "Bayer 04 Leverkusen",
+            "venue": "home",
+            "gf": 0,
+            "ga": 1,
+            "result": "L"
+          },
+          {
+            "date": "2026-04-18",
+            "opponent": "TSG 1899 Hoffenheim",
+            "venue": "away",
+            "gf": 1,
+            "ga": 2,
+            "result": "L"
+          },
+          {
+            "date": "2026-04-26",
+            "opponent": "SC Freiburg",
+            "venue": "home",
+            "gf": 4,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-05-03",
+            "opponent": "Borussia M\u00f6nchengladbach",
+            "venue": "away",
+            "gf": 0,
+            "ga": 1,
+            "result": "L"
+          },
+          {
+            "date": "2026-05-08",
+            "opponent": "Eintracht Frankfurt",
+            "venue": "home",
+            "gf": 3,
+            "ga": 2,
+            "result": "W"
+          },
+          {
+            "date": "2026-05-16",
+            "opponent": "SV Werder Bremen",
+            "venue": "away",
+            "gf": 2,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-08-29",
+            "opponent": "Hamburger SV",
+            "venue": "home",
+            "gf": 2,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-09-05",
+            "opponent": "TSG 1899 Hoffenheim",
+            "venue": "away",
+            "gf": 3,
+            "ga": 2,
+            "result": "W"
+          },
+          {
+            "date": "2026-09-12",
+            "opponent": "SC Paderborn 07",
+            "venue": "home",
+            "gf": 3,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-09-19",
+            "opponent": "VfB Stuttgart",
+            "venue": "away",
+            "gf": 1,
+            "ga": 0,
+            "result": "W"
+          }
+        ],
+        "played": 10,
+        "wins": 7,
+        "draws": 0,
+        "losses": 3,
+        "goals_for": 19,
+        "goals_against": 8
+      },
+      "away": {
+        "matches": [
+          {
+            "date": "2026-04-12",
+            "opponent": "SC Freiburg",
+            "venue": "home",
+            "gf": 0,
+            "ga": 1,
+            "result": "L"
+          },
+          {
+            "date": "2026-04-19",
+            "opponent": "Borussia M\u00f6nchengladbach",
+            "venue": "away",
+            "gf": 1,
+            "ga": 1,
+            "result": "D"
+          },
+          {
+            "date": "2026-04-25",
+            "opponent": "FC Bayern M\u00fcnchen",
+            "venue": "home",
+            "gf": 3,
+            "ga": 4,
+            "result": "L"
+          },
+          {
+            "date": "2026-05-03",
+            "opponent": "FC St. Pauli 1910",
+            "venue": "away",
+            "gf": 2,
+            "ga": 1,
+            "result": "W"
+          },
+          {
+            "date": "2026-05-10",
+            "opponent": "1. FC Union Berlin",
+            "venue": "home",
+            "gf": 1,
+            "ga": 3,
+            "result": "L"
+          },
+          {
+            "date": "2026-05-16",
+            "opponent": "1. FC Heidenheim 1846",
+            "venue": "away",
+            "gf": 2,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-08-29",
+            "opponent": "SC Paderborn 07",
+            "venue": "home",
+            "gf": 0,
+            "ga": 0,
+            "result": "D"
+          },
+          {
+            "date": "2026-09-06",
+            "opponent": "Hamburger SV",
+            "venue": "away",
+            "gf": 5,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-09-12",
+            "opponent": "Eintracht Frankfurt",
+            "venue": "home",
+            "gf": 1,
+            "ga": 3,
+            "result": "L"
+          },
+          {
+            "date": "2026-09-19",
+            "opponent": "Borussia M\u00f6nchengladbach",
+            "venue": "away",
+            "gf": 4,
+            "ga": 3,
+            "result": "W"
+          }
+        ],
+        "played": 10,
+        "wins": 4,
+        "draws": 2,
+        "losses": 4,
+        "goals_for": 19,
+        "goals_against": 16
+      },
+      "head_to_head": [
+        {
+          "date": "2024-05-11",
+          "home": "1. FSV Mainz 05",
+          "away": "Borussia Dortmund",
+          "home_goals": 3,
+          "away_goals": 0
+        },
+        {
+          "date": "2024-11-09",
+          "home": "1. FSV Mainz 05",
+          "away": "Borussia Dortmund",
+          "home_goals": 3,
+          "away_goals": 1
+        },
+        {
+          "date": "2025-03-30",
+          "home": "Borussia Dortmund",
+          "away": "1. FSV Mainz 05",
+          "home_goals": 3,
+          "away_goals": 1
+        },
+        {
+          "date": "2025-09-27",
+          "home": "1. FSV Mainz 05",
+          "away": "Borussia Dortmund",
+          "home_goals": 0,
+          "away_goals": 2
+        },
+        {
+          "date": "2026-02-13",
+          "home": "Borussia Dortmund",
+          "away": "1. FSV Mainz 05",
+          "home_goals": 4,
+          "away_goals": 0
+        }
+      ]
+    },
+    "goal_markets": {
+      "markets": {
+        "btts_yes": 0.5469105826198765,
+        "btts_no": 0.4530894173801236,
+        "over_1_5": 0.8205089789707608,
+        "under_1_5": 0.1794910210292392,
+        "over_2_5": 0.5945275272331876,
+        "under_2_5": 0.4054724727668124,
+        "over_3_5": 0.37072125838054315,
+        "under_3_5": 0.6292787416194568,
+        "home_over_0_5": 0.8818339992193241,
+        "home_under_0_5": 0.11816600078067585,
+        "home_over_1_5": 0.6294709733069278,
+        "home_under_1_5": 0.3705290266930722,
+        "home_over_2_5": 0.35998949628771154,
+        "home_under_2_5": 0.6400105037122885,
+        "away_over_0_5": 0.611124942341888,
+        "away_under_0_5": 0.38887505765811203,
+        "away_over_1_5": 0.24383354875082372,
+        "away_under_1_5": 0.7561664512491763,
+        "away_over_2_5": 0.07038070682971904,
+        "away_under_2_5": 0.9296192931702809
+      },
+      "asian_handicap": {
+        "home_minus_1_5": {
+          "side": "home",
+          "line": -1.5,
+          "win": 0.41006101430681835,
+          "push": 0.0,
+          "loss": 0.5899389856931817
+        },
+        "home_minus_1_0": {
+          "side": "home",
+          "line": -1.0,
+          "win": 0.41006101430681824,
+          "push": 0.22858874173527066,
+          "loss": 0.361350243957911
+        },
+        "home_minus_0_5": {
+          "side": "home",
+          "line": -0.5,
+          "win": 0.638649756042089,
+          "push": 0.0,
+          "loss": 0.361350243957911
+        },
+        "home_plus_0_0": {
+          "side": "home",
+          "line": 0.0,
+          "win": 0.6386497560420891,
+          "push": 0.21329423959075186,
+          "loss": 0.14805600436715918
+        },
+        "home_plus_0_5": {
+          "side": "home",
+          "line": 0.5,
+          "win": 0.8519439956328408,
+          "push": 0.0,
+          "loss": 0.14805600436715916
+        },
+        "home_plus_1_0": {
+          "side": "home",
+          "line": 1.0,
+          "win": 0.8519439956328408,
+          "push": 0.09663137712495518,
+          "loss": 0.05142462724220396
+        },
+        "home_plus_1_5": {
+          "side": "home",
+          "line": 1.5,
+          "win": 0.948575372757796,
+          "push": 0.0,
+          "loss": 0.051424627242203966
+        },
+        "away_minus_1_5": {
+          "side": "away",
+          "line": -1.5,
+          "win": 0.051424627242203966,
+          "push": 0.0,
+          "loss": 0.948575372757796
+        },
+        "away_minus_1_0": {
+          "side": "away",
+          "line": -1.0,
+          "win": 0.05142462724220396,
+          "push": 0.09663137712495518,
+          "loss": 0.8519439956328408
+        },
+        "away_minus_0_5": {
+          "side": "away",
+          "line": -0.5,
+          "win": 0.14805600436715916,
+          "push": 0.0,
+          "loss": 0.8519439956328408
+        },
+        "away_plus_0_0": {
+          "side": "away",
+          "line": 0.0,
+          "win": 0.14805600436715916,
+          "push": 0.21329423959075183,
+          "loss": 0.638649756042089
+        },
+        "away_plus_0_5": {
+          "side": "away",
+          "line": 0.5,
+          "win": 0.361350243957911,
+          "push": 0.0,
+          "loss": 0.638649756042089
+        },
+        "away_plus_1_0": {
+          "side": "away",
+          "line": 1.0,
+          "win": 0.36135024395791104,
+          "push": 0.22858874173527072,
+          "loss": 0.41006101430681835
+        },
+        "away_plus_1_5": {
+          "side": "away",
+          "line": 1.5,
+          "win": 0.5899389856931817,
+          "push": 0.0,
+          "loss": 0.41006101430681835
+        }
+      },
+      "correct_scores": [
+        {
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.10479462491364094
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.10069059817007245
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.09897822724136626
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.09013785556060817
+        },
+        {
+          "home_goals": 3,
+          "away_goals": 0,
+          "probability": 0.07460208088012033
+        },
+        {
+          "home_goals": 3,
+          "away_goals": 1,
+          "probability": 0.07046145467972542
+        }
+      ],
+      "grid_max_goals": [
+        12,
+        12
+      ],
+      "grid_truncated_and_renormalized": true
+    },
+    "snapshot_id": "ad9017e2903b33c35bb26d55"
+  },
+  {
+    "league": "Bundesliga",
+    "home": "Borussia Dortmund",
+    "away": "1. FSV Mainz 05",
+    "kickoff_utc": "2027-01-08T19:30:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "Bayesian Goals",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 565908,
+    "p_home": 0.6978190976805402,
+    "p_draw": 0.16230980106210402,
+    "p_away": 0.13987110125735597,
+    "goal_markets": {
+      "markets": {
+        "btts_yes": 0.6329251446958563,
+        "btts_no": 0.3670748553041438,
+        "over_1_5": 0.8930851442066008,
+        "under_1_5": 0.10691485579339921,
+        "over_2_5": 0.7319868677531561,
+        "under_2_5": 0.26801313224684387,
+        "over_3_5": 0.5276344969829143,
+        "under_3_5": 0.4723655030170857,
+        "home_over_0_5": 0.9304169589998107,
+        "home_under_0_5": 0.0695830410001893,
+        "home_over_1_5": 0.7449615163891097,
+        "home_under_1_5": 0.2550384836108903,
+        "home_over_2_5": 0.4978199665261388,
+        "home_under_2_5": 0.5021800334738612,
+        "away_over_0_5": 0.6802596820421727,
+        "away_under_0_5": 0.3197403179578273,
+        "away_over_1_5": 0.3156770252982397,
+        "away_under_1_5": 0.6843229747017603,
+        "away_over_2_5": 0.10782004553506179,
+        "away_under_2_5": 0.8921799544649383
+      },
+      "asian_handicap": {
+        "home_minus_1_5": {
+          "side": "home",
+          "line": -1.5,
+          "win": 0.4892744821070504,
+          "push": 0.0,
+          "loss": 0.5107255178929497
+        },
+        "home_minus_1_0": {
+          "side": "home",
+          "line": -1.0,
+          "win": 0.48927448210705027,
+          "push": 0.20854461557348974,
+          "loss": 0.30218090231945993
+        },
+        "home_minus_0_5": {
+          "side": "home",
+          "line": -0.5,
+          "win": 0.69781909768054,
+          "push": 0.0,
+          "loss": 0.30218090231946
+        },
+        "home_plus_0_0": {
+          "side": "home",
+          "line": 0.0,
+          "win": 0.6978190976805401,
+          "push": 0.16230980106210405,
+          "loss": 0.13987110125735597
+        },
+        "home_plus_0_5": {
+          "side": "home",
+          "line": 0.5,
+          "win": 0.8601288987426441,
+          "push": 0.0,
+          "loss": 0.13987110125735594
+        },
+        "home_plus_1_0": {
+          "side": "home",
+          "line": 1.0,
+          "win": 0.8601288987426441,
+          "push": 0.08921983295258194,
+          "loss": 0.05065126830477398
+        },
+        "home_plus_1_5": {
+          "side": "home",
+          "line": 1.5,
+          "win": 0.949348731695226,
+          "push": 0.0,
+          "loss": 0.05065126830477398
+        },
+        "away_minus_1_5": {
+          "side": "away",
+          "line": -1.5,
+          "win": 0.05065126830477398,
+          "push": 0.0,
+          "loss": 0.949348731695226
+        },
+        "away_minus_1_0": {
+          "side": "away",
+          "line": -1.0,
+          "win": 0.05065126830477398,
+          "push": 0.08921983295258194,
+          "loss": 0.8601288987426441
+        },
+        "away_minus_0_5": {
+          "side": "away",
+          "line": -0.5,
+          "win": 0.13987110125735594,
+          "push": 0.0,
+          "loss": 0.8601288987426441
+        },
+        "away_plus_0_0": {
+          "side": "away",
+          "line": 0.0,
+          "win": 0.13987110125735597,
+          "push": 0.16230980106210405,
+          "loss": 0.6978190976805401
+        },
+        "away_plus_0_5": {
+          "side": "away",
+          "line": 0.5,
+          "win": 0.30218090231946,
+          "push": 0.0,
+          "loss": 0.69781909768054
+        },
+        "away_plus_1_0": {
+          "side": "away",
+          "line": 1.0,
+          "win": 0.30218090231946,
+          "push": 0.2085446155734898,
+          "loss": 0.4892744821070504
+        },
+        "away_plus_1_5": {
+          "side": "away",
+          "line": 1.5,
+          "win": 0.5107255178929497,
+          "push": 0.0,
+          "loss": 0.4892744821070504
+        }
+      },
+      "correct_scores": [
+        {
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.0901035228408551
+        },
+        {
+          "home_goals": 3,
+          "away_goals": 1,
+          "probability": 0.08004914449000423
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.07902111773377657
+        },
+        {
+          "home_goals": 3,
+          "away_goals": 0,
+          "probability": 0.07020339129697768
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.0676138379746313
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.05929758218735511
+        }
+      ],
+      "grid_max_goals": [
+        12,
+        12
+      ],
+      "grid_truncated_and_renormalized": true
+    },
+    "snapshot_id": "a9e7125a6a25d3cc50658d98"
+  },
+  {
+    "league": "Bundesliga",
+    "home": "Borussia Dortmund",
+    "away": "1. FSV Mainz 05",
+    "kickoff_utc": "2027-01-08T19:30:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "Elo",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 565908,
+    "p_home": 0.6973243676630048,
+    "p_draw": 0.13081958625975684,
+    "p_away": 0.1718560460772384,
+    "snapshot_id": "c6737a1f1778bc49fed2fc2a"
+  },
+  {
+    "league": "Bundesliga",
+    "home": "Borussia Dortmund",
+    "away": "1. FSV Mainz 05",
+    "kickoff_utc": "2027-01-08T19:30:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "DC + Bayesian (50/50)",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 565908,
+    "p_home": 0.6682344268613146,
+    "p_draw": 0.18780202032642793,
+    "p_away": 0.14396355281225753,
+    "goal_markets": {
+      "markets": {
+        "btts_yes": 0.5899178636578662,
+        "btts_no": 0.41008213634213364,
+        "over_1_5": 0.8567970615886807,
+        "under_1_5": 0.14320293841131926,
+        "over_2_5": 0.6632571974931718,
+        "under_2_5": 0.3367428025068282,
+        "over_3_5": 0.44917787768172873,
+        "under_3_5": 0.5508221223182712,
+        "home_over_0_5": 0.9061254791095673,
+        "home_under_0_5": 0.09387452089043269,
+        "home_over_1_5": 0.6872162448480188,
+        "home_under_1_5": 0.3127837551519812,
+        "home_over_2_5": 0.4289047314069251,
+        "home_under_2_5": 0.5710952685930749,
+        "away_over_0_5": 0.6456923121920304,
+        "away_under_0_5": 0.3543076878079696,
+        "away_over_1_5": 0.2797552870245318,
+        "away_under_1_5": 0.7202447129754682,
+        "away_over_2_5": 0.08910037618239042,
+        "away_under_2_5": 0.9108996238176096
+      },
+      "asian_handicap": {
+        "home_minus_1_5": {
+          "side": "home",
+          "line": -1.5,
+          "win": 0.44966774820693434,
+          "push": 0.0,
+          "loss": 0.5503322517930657
+        },
+        "home_minus_1_0": {
+          "side": "home",
+          "line": -1.0,
+          "win": 0.44966774820693434,
+          "push": 0.21856667865438023,
+          "loss": 0.33176557313868543
+        },
+        "home_minus_0_5": {
+          "side": "home",
+          "line": -0.5,
+          "win": 0.6682344268613145,
+          "push": 0.0,
+          "loss": 0.3317655731386855
+        },
+        "home_plus_0_0": {
+          "side": "home",
+          "line": 0.0,
+          "win": 0.6682344268613145,
+          "push": 0.18780202032642795,
+          "loss": 0.14396355281225756
+        },
+        "home_plus_0_5": {
+          "side": "home",
+          "line": 0.5,
+          "win": 0.8560364471877424,
+          "push": 0.0,
+          "loss": 0.14396355281225753
+        },
+        "home_plus_1_0": {
+          "side": "home",
+          "line": 1.0,
+          "win": 0.8560364471877424,
+          "push": 0.09292560503876855,
+          "loss": 0.051037947773488974
+        },
+        "home_plus_1_5": {
+          "side": "home",
+          "line": 1.5,
+          "win": 0.948962052226511,
+          "push": 0.0,
+          "loss": 0.051037947773488974
+        },
+        "away_minus_1_5": {
+          "side": "away",
+          "line": -1.5,
+          "win": 0.051037947773488974,
+          "push": 0.0,
+          "loss": 0.948962052226511
+        },
+        "away_minus_1_0": {
+          "side": "away",
+          "line": -1.0,
+          "win": 0.051037947773488974,
+          "push": 0.09292560503876855,
+          "loss": 0.8560364471877424
+        },
+        "away_minus_0_5": {
+          "side": "away",
+          "line": -0.5,
+          "win": 0.14396355281225753,
+          "push": 0.0,
+          "loss": 0.8560364471877424
+        },
+        "away_plus_0_0": {
+          "side": "away",
+          "line": 0.0,
+          "win": 0.14396355281225756,
+          "push": 0.18780202032642795,
+          "loss": 0.6682344268613145
+        },
+        "away_plus_0_5": {
+          "side": "away",
+          "line": 0.5,
+          "win": 0.3317655731386855,
+          "push": 0.0,
+          "loss": 0.6682344268613145
+        },
+        "away_plus_1_0": {
+          "side": "away",
+          "line": 1.0,
+          "win": 0.33176557313868543,
+          "push": 0.21856667865438023,
+          "loss": 0.44966774820693434
+        },
+        "away_plus_1_5": {
+          "side": "away",
+          "line": 1.5,
+          "win": 0.5503322517930657,
+          "push": 0.0,
+          "loss": 0.44966774820693434
+        }
+      },
+      "correct_scores": [
+        {
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.09454087504111068
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.09190787132370876
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.08415221807235188
+        },
+        {
+          "home_goals": 3,
+          "away_goals": 1,
+          "probability": 0.07525529958486482
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.07471771887398164
+        },
+        {
+          "home_goals": 3,
+          "away_goals": 0,
+          "probability": 0.072402736088549
+        }
+      ],
+      "grid_max_goals": [
+        12,
+        12
+      ],
+      "grid_truncated_and_renormalized": true
+    },
+    "screen_markets": [
+      {
+        "key": "away_over_0_5",
+        "probability": 0.6456923121920304,
+        "model_range": {
+          "spread": 0.06913473970028472
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_over_1_5",
+        "probability": 0.2797552870245318,
+        "model_range": {
+          "spread": 0.07184347654741599
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_over_2_5",
+        "probability": 0.08910037618239042,
+        "model_range": {
+          "spread": 0.037439338705342745
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_under_0_5",
+        "probability": 0.3543076878079696,
+        "model_range": {
+          "spread": 0.06913473970028472
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_under_1_5",
+        "probability": 0.7202447129754682,
+        "model_range": {
+          "spread": 0.07184347654741596
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_under_2_5",
+        "probability": 0.9108996238176096,
+        "model_range": {
+          "spread": 0.03743933870534266
+        },
+        "conditional": false
+      },
+      {
+        "key": "btts_no",
+        "probability": 0.41008213634213364,
+        "model_range": {
+          "spread": 0.0860145620759798
+        },
+        "conditional": false
+      },
+      {
+        "key": "btts_yes",
+        "probability": 0.5899178636578662,
+        "model_range": {
+          "spread": 0.0860145620759798
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_over_0_5",
+        "probability": 0.9061254791095673,
+        "model_range": {
+          "spread": 0.048582959780486545
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_over_1_5",
+        "probability": 0.6872162448480188,
+        "model_range": {
+          "spread": 0.11549054308218187
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_over_2_5",
+        "probability": 0.4289047314069251,
+        "model_range": {
+          "spread": 0.13783047023842726
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_under_0_5",
+        "probability": 0.09387452089043269,
+        "model_range": {
+          "spread": 0.048582959780486545
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_under_1_5",
+        "probability": 0.3127837551519812,
+        "model_range": {
+          "spread": 0.11549054308218187
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_under_2_5",
+        "probability": 0.5710952685930749,
+        "model_range": {
+          "spread": 0.13783047023842732
+        },
+        "conditional": false
+      },
+      {
+        "key": "over_1_5",
+        "probability": 0.8567970615886807,
+        "model_range": {
+          "spread": 0.07257616523583998
+        },
+        "conditional": false
+      },
+      {
+        "key": "over_2_5",
+        "probability": 0.6632571974931718,
+        "model_range": {
+          "spread": 0.13745934051996855
+        },
+        "conditional": false
+      },
+      {
+        "key": "over_3_5",
+        "probability": 0.44917787768172873,
+        "model_range": {
+          "spread": 0.15691323860237116
+        },
+        "conditional": false
+      },
+      {
+        "key": "under_1_5",
+        "probability": 0.14320293841131926,
+        "model_range": {
+          "spread": 0.07257616523583998
+        },
+        "conditional": false
+      },
+      {
+        "key": "under_2_5",
+        "probability": 0.3367428025068282,
+        "model_range": {
+          "spread": 0.13745934051996855
+        },
+        "conditional": false
+      },
+      {
+        "key": "under_3_5",
+        "probability": 0.5508221223182712,
+        "model_range": {
+          "spread": 0.15691323860237116
+        },
+        "conditional": false
+      }
+    ],
+    "frozen_screen": {
+      "status": "RESEARCH_SCREEN_ONLY",
+      "candidate": {
+        "market": "away_under_2_5",
+        "probability": 0.9108996238176096,
+        "model_disagreement": 0.03743933870534266,
+        "minimum_hypothetical_scenario_probability": null
+      },
+      "candidates_considered": 3,
+      "expert_pick": false,
+      "historical_reliability": "NOT_ESTABLISHED_FOR_THIS_SELECTION_POLICY",
+      "calibration": "NOT_VERIFIED",
+      "note": "80% is an uncalibrated screening threshold, NOT a measured win rate. Historical out-of-sample and forward testing are required before endorsement."
+    },
+    "screen_policy_version": "intelligence_selection.screen_outlook_default_80pct_10pct_spread",
+    "snapshot_id": "00829b04179a12d2c0a721cf"
+  },
+  {
+    "league": "La Liga",
+    "home": "Elche CF",
+    "away": "Getafe CF",
+    "kickoff_utc": "2027-01-08T20:00:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "Dixon-Coles",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 564809,
+    "p_home": 0.43130004682627715,
+    "p_draw": 0.30310152259302886,
+    "p_away": 0.26559843058069416,
+    "expected_goals": {
+      "home": 1.174893635229615,
+      "away": 0.855005617643515
+    },
+    "historical_context": {
+      "source": "historical league results used for training",
+      "home": {
+        "matches": [
+          {
+            "date": "2026-05-12",
+            "opponent": "Real Betis Balompi\u00e9",
+            "venue": "away",
+            "gf": 1,
+            "ga": 2,
+            "result": "L"
+          },
+          {
+            "date": "2026-05-17",
+            "opponent": "Getafe CF",
+            "venue": "home",
+            "gf": 1,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-05-23",
+            "opponent": "Girona FC",
+            "venue": "away",
+            "gf": 1,
+            "ga": 1,
+            "result": "D"
+          },
+          {
+            "date": "2026-08-17",
+            "opponent": "RC Deportivo La Coru\u00f1a",
+            "venue": "away",
+            "gf": 1,
+            "ga": 1,
+            "result": "D"
+          },
+          {
+            "date": "2026-08-23",
+            "opponent": "FC Barcelona",
+            "venue": "home",
+            "gf": 0,
+            "ga": 5,
+            "result": "L"
+          },
+          {
+            "date": "2026-08-28",
+            "opponent": "Real Racing Club de Santander",
+            "venue": "away",
+            "gf": 2,
+            "ga": 3,
+            "result": "L"
+          },
+          {
+            "date": "2026-09-07",
+            "opponent": "Real Sociedad de F\u00fatbol",
+            "venue": "home",
+            "gf": 2,
+            "ga": 3,
+            "result": "L"
+          },
+          {
+            "date": "2026-09-12",
+            "opponent": "Athletic Club",
+            "venue": "away",
+            "gf": 1,
+            "ga": 1,
+            "result": "D"
+          },
+          {
+            "date": "2026-09-15",
+            "opponent": "Real Madrid CF",
+            "venue": "home",
+            "gf": 2,
+            "ga": 3,
+            "result": "L"
+          },
+          {
+            "date": "2026-09-18",
+            "opponent": "RCD Espanyol de Barcelona",
+            "venue": "away",
+            "gf": 3,
+            "ga": 1,
+            "result": "W"
+          }
+        ],
+        "played": 10,
+        "wins": 2,
+        "draws": 3,
+        "losses": 5,
+        "goals_for": 14,
+        "goals_against": 20
+      },
+      "away": {
+        "matches": [
+          {
+            "date": "2026-05-13",
+            "opponent": "RCD Mallorca",
+            "venue": "home",
+            "gf": 3,
+            "ga": 1,
+            "result": "W"
+          },
+          {
+            "date": "2026-05-17",
+            "opponent": "Elche CF",
+            "venue": "away",
+            "gf": 0,
+            "ga": 1,
+            "result": "L"
+          },
+          {
+            "date": "2026-05-23",
+            "opponent": "CA Osasuna",
+            "venue": "home",
+            "gf": 1,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-08-15",
+            "opponent": "Deportivo Alav\u00e9s",
+            "venue": "away",
+            "gf": 0,
+            "ga": 3,
+            "result": "L"
+          },
+          {
+            "date": "2026-08-23",
+            "opponent": "Real Racing Club de Santander",
+            "venue": "home",
+            "gf": 1,
+            "ga": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-08-31",
+            "opponent": "CA Osasuna",
+            "venue": "away",
+            "gf": 0,
+            "ga": 1,
+            "result": "L"
+          },
+          {
+            "date": "2026-09-07",
+            "opponent": "RC Celta de Vigo",
+            "venue": "home",
+            "gf": 1,
+            "ga": 1,
+            "result": "D"
+          },
+          {
+            "date": "2026-09-13",
+            "opponent": "RC Deportivo La Coru\u00f1a",
+            "venue": "home",
+            "gf": 1,
+            "ga": 1,
+            "result": "D"
+          },
+          {
+            "date": "2026-09-17",
+            "opponent": "Real Betis Balompi\u00e9",
+            "venue": "away",
+            "gf": 0,
+            "ga": 1,
+            "result": "L"
+          },
+          {
+            "date": "2026-09-20",
+            "opponent": "M\u00e1laga CF",
+            "venue": "home",
+            "gf": 1,
+            "ga": 0,
+            "result": "W"
+          }
+        ],
+        "played": 10,
+        "wins": 4,
+        "draws": 2,
+        "losses": 4,
+        "goals_for": 8,
+        "goals_against": 9
+      },
+      "head_to_head": [
+        {
+          "date": "2022-05-22",
+          "home": "Elche CF",
+          "away": "Getafe CF",
+          "home_goals": 3,
+          "away_goals": 1
+        },
+        {
+          "date": "2022-10-31",
+          "home": "Elche CF",
+          "away": "Getafe CF",
+          "home_goals": 0,
+          "away_goals": 1
+        },
+        {
+          "date": "2023-05-20",
+          "home": "Getafe CF",
+          "away": "Elche CF",
+          "home_goals": 1,
+          "away_goals": 1
+        },
+        {
+          "date": "2025-11-28",
+          "home": "Getafe CF",
+          "away": "Elche CF",
+          "home_goals": 1,
+          "away_goals": 0
+        },
+        {
+          "date": "2026-05-17",
+          "home": "Elche CF",
+          "away": "Getafe CF",
+          "home_goals": 1,
+          "away_goals": 0
+        }
+      ]
+    },
+    "goal_markets": {
+      "markets": {
+        "btts_yes": 0.3985817374177039,
+        "btts_no": 0.6014182625822962,
+        "over_1_5": 0.6033921246531986,
+        "under_1_5": 0.3966078753468014,
+        "over_2_5": 0.3314158328413126,
+        "under_2_5": 0.6685841671586874,
+        "over_3_5": 0.1483116958814099,
+        "under_3_5": 0.8516883041185901,
+        "home_over_0_5": 0.691148170969306,
+        "home_under_0_5": 0.30885182903069397,
+        "home_over_1_5": 0.32828012281211816,
+        "home_under_1_5": 0.6717198771878818,
+        "home_over_2_5": 0.1151144427080815,
+        "home_under_2_5": 0.8848855572919185,
+        "away_over_0_5": 0.5747191979963402,
+        "away_under_0_5": 0.4252808020036598,
+        "away_over_1_5": 0.21110172320727152,
+        "away_under_1_5": 0.7888982767927285,
+        "away_over_2_5": 0.055654231398270054,
+        "away_under_2_5": 0.9443457686017299
+      },
+      "asian_handicap": {
+        "home_minus_1_5": {
+          "side": "home",
+          "line": -1.5,
+          "win": 0.18671418948442559,
+          "push": 0.0,
+          "loss": 0.8132858105155744
+        },
+        "home_minus_1_0": {
+          "side": "home",
+          "line": -1.0,
+          "win": 0.1867141894844256,
+          "push": 0.24458585734185145,
+          "loss": 0.568699953173723
+        },
+        "home_minus_0_5": {
+          "side": "home",
+          "line": -0.5,
+          "win": 0.4313000468262771,
+          "push": 0.0,
+          "loss": 0.568699953173723
+        },
+        "home_plus_0_0": {
+          "side": "home",
+          "line": 0.0,
+          "win": 0.431300046826277,
+          "push": 0.3031015225930288,
+          "loss": 0.2655984305806941
+        },
+        "home_plus_0_5": {
+          "side": "home",
+          "line": 0.5,
+          "win": 0.7344015694193059,
+          "push": 0.0,
+          "loss": 0.26559843058069416
+        },
+        "home_plus_1_0": {
+          "side": "home",
+          "line": 1.0,
+          "win": 0.7344015694193059,
+          "push": 0.17762070703447064,
+          "loss": 0.08797772354622353
+        },
+        "home_plus_1_5": {
+          "side": "home",
+          "line": 1.5,
+          "win": 0.9120222764537764,
+          "push": 0.0,
+          "loss": 0.08797772354622353
+        },
+        "away_minus_1_5": {
+          "side": "away",
+          "line": -1.5,
+          "win": 0.08797772354622353,
+          "push": 0.0,
+          "loss": 0.9120222764537764
+        },
+        "away_minus_1_0": {
+          "side": "away",
+          "line": -1.0,
+          "win": 0.08797772354622353,
+          "push": 0.17762070703447064,
+          "loss": 0.7344015694193059
+        },
+        "away_minus_0_5": {
+          "side": "away",
+          "line": -0.5,
+          "win": 0.26559843058069416,
+          "push": 0.0,
+          "loss": 0.7344015694193059
+        },
+        "away_plus_0_0": {
+          "side": "away",
+          "line": 0.0,
+          "win": 0.26559843058069416,
+          "push": 0.30310152259302886,
+          "loss": 0.4313000468262771
+        },
+        "away_plus_0_5": {
+          "side": "away",
+          "line": 0.5,
+          "win": 0.568699953173723,
+          "push": 0.0,
+          "loss": 0.4313000468262771
+        },
+        "away_plus_1_0": {
+          "side": "away",
+          "line": 1.0,
+          "win": 0.568699953173723,
+          "push": 0.24458585734185145,
+          "loss": 0.1867141894844256
+        },
+        "away_plus_1_5": {
+          "side": "away",
+          "line": 1.5,
+          "win": 0.8132858105155744,
+          "push": 0.0,
+          "loss": 0.18671418948442559
+        }
+      },
+      "correct_scores": [
+        {
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.15295519964020446
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.1333107782541418
+        },
+        {
+          "home_goals": 0,
+          "away_goals": 0,
+          "probability": 0.13271436845205792
+        },
+        {
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.1109383072545391
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.09065527139430034
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.07751076631112423
+        }
+      ],
+      "grid_max_goals": [
+        12,
+        12
+      ],
+      "grid_truncated_and_renormalized": true
+    },
+    "snapshot_id": "8ee56deab5a23df2d0dffecd"
+  },
+  {
+    "league": "La Liga",
+    "home": "Elche CF",
+    "away": "Getafe CF",
+    "kickoff_utc": "2027-01-08T20:00:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "Bayesian Goals",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 564809,
+    "p_home": 0.38161456541958066,
+    "p_draw": 0.3031603778966063,
+    "p_away": 0.31522505668381295,
+    "goal_markets": {
+      "markets": {
+        "btts_yes": 0.4094725602712019,
+        "btts_no": 0.5905274397287982,
+        "over_1_5": 0.6071340290531861,
+        "under_1_5": 0.39286597094681386,
+        "over_2_5": 0.3366242477017716,
+        "under_2_5": 0.6633757522982284,
+        "over_3_5": 0.15185259124782055,
+        "under_3_5": 0.8481474087521794,
+        "home_over_0_5": 0.6633256111051304,
+        "home_under_0_5": 0.33667438889486956,
+        "home_over_1_5": 0.29680873400194924,
+        "home_under_1_5": 0.7031912659980508,
+        "home_over_2_5": 0.09730644687755492,
+        "home_under_2_5": 0.902693553122445,
+        "away_over_0_5": 0.6173025033497531,
+        "away_under_0_5": 0.3826974966502469,
+        "away_over_1_5": 0.24971756708753493,
+        "away_under_1_5": 0.7502824329124651,
+        "away_over_2_5": 0.07318298487887985,
+        "away_under_2_5": 0.9268170151211201
+      },
+      "asian_handicap": {
+        "home_minus_1_5": {
+          "side": "home",
+          "line": -1.5,
+          "win": 0.15406121482494778,
+          "push": 0.0,
+          "loss": 0.8459387851750523
+        },
+        "home_minus_1_0": {
+          "side": "home",
+          "line": -1.0,
+          "win": 0.15406121482494778,
+          "push": 0.2275533505946329,
+          "loss": 0.6183854345804194
+        },
+        "home_minus_0_5": {
+          "side": "home",
+          "line": -0.5,
+          "win": 0.38161456541958066,
+          "push": 0.0,
+          "loss": 0.6183854345804194
+        },
+        "home_plus_0_0": {
+          "side": "home",
+          "line": 0.0,
+          "win": 0.38161456541958055,
+          "push": 0.3031603778966063,
+          "loss": 0.315225056683813
+        },
+        "home_plus_0_5": {
+          "side": "home",
+          "line": 0.5,
+          "win": 0.684774943316187,
+          "push": 0.0,
+          "loss": 0.315225056683813
+        },
+        "home_plus_1_0": {
+          "side": "home",
+          "line": 1.0,
+          "win": 0.684774943316187,
+          "push": 0.20077120325837383,
+          "loss": 0.11445385342543919
+        },
+        "home_plus_1_5": {
+          "side": "home",
+          "line": 1.5,
+          "win": 0.8855461465745609,
+          "push": 0.0,
+          "loss": 0.11445385342543919
+        },
+        "away_minus_1_5": {
+          "side": "away",
+          "line": -1.5,
+          "win": 0.11445385342543919,
+          "push": 0.0,
+          "loss": 0.8855461465745609
+        },
+        "away_minus_1_0": {
+          "side": "away",
+          "line": -1.0,
+          "win": 0.11445385342543919,
+          "push": 0.20077120325837383,
+          "loss": 0.684774943316187
+        },
+        "away_minus_0_5": {
+          "side": "away",
+          "line": -0.5,
+          "win": 0.315225056683813,
+          "push": 0.0,
+          "loss": 0.684774943316187
+        },
+        "away_plus_0_0": {
+          "side": "away",
+          "line": 0.0,
+          "win": 0.315225056683813,
+          "push": 0.3031603778966063,
+          "loss": 0.38161456541958055
+        },
+        "away_plus_0_5": {
+          "side": "away",
+          "line": 0.5,
+          "win": 0.6183854345804194,
+          "push": 0.0,
+          "loss": 0.38161456541958066
+        },
+        "away_plus_1_0": {
+          "side": "away",
+          "line": 1.0,
+          "win": 0.6183854345804194,
+          "push": 0.2275533505946329,
+          "loss": 0.15406121482494778
+        },
+        "away_plus_1_5": {
+          "side": "away",
+          "line": 1.5,
+          "win": 0.8459387851750523,
+          "push": 0.0,
+          "loss": 0.15406121482494778
+        }
+      },
+      "correct_scores": [
+        {
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.14026509134745369
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.13472608290900015
+        },
+        {
+          "home_goals": 0,
+          "away_goals": 0,
+          "probability": 0.12884444581631826
+        },
+        {
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.12375643378304188
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.07634902585850448
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.07333403549678724
+        }
+      ],
+      "grid_max_goals": [
+        12,
+        12
+      ],
+      "grid_truncated_and_renormalized": true
+    },
+    "snapshot_id": "8169ef2191c26b79cd9d88b9"
+  },
+  {
+    "league": "La Liga",
+    "home": "Elche CF",
+    "away": "Getafe CF",
+    "kickoff_utc": "2027-01-08T20:00:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "Elo",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 564809,
+    "p_home": 0.3940804362458067,
+    "p_draw": 0.2619285519841906,
+    "p_away": 0.3439910117700027,
+    "snapshot_id": "dbbdac737934ee53f82181d9"
+  },
+  {
+    "league": "La Liga",
+    "home": "Elche CF",
+    "away": "Getafe CF",
+    "kickoff_utc": "2027-01-08T20:00:00+00:00",
+    "captured_at_utc": "2027-01-02T12:05:11.531336+00:00",
+    "model": "DC + Bayesian (50/50)",
+    "model_version": "e4c37c9779193e1f4f66fd29a7cae478f437481b",
+    "provider_match_id": 564809,
+    "p_home": 0.4064573061229289,
+    "p_draw": 0.3031309502448176,
+    "p_away": 0.2904117436322535,
+    "goal_markets": {
+      "markets": {
+        "btts_yes": 0.40402714884445284,
+        "btts_no": 0.595972851155547,
+        "over_1_5": 0.6052630768531923,
+        "under_1_5": 0.39473692314680775,
+        "over_2_5": 0.334020040271542,
+        "under_2_5": 0.665979959728458,
+        "over_3_5": 0.1500821435646152,
+        "under_3_5": 0.8499178564353849,
+        "home_over_0_5": 0.6772368910372182,
+        "home_under_0_5": 0.3227631089627818,
+        "home_over_1_5": 0.3125444284070336,
+        "home_under_1_5": 0.6874555715929664,
+        "home_over_2_5": 0.10621044479281817,
+        "home_under_2_5": 0.8937895552071818,
+        "away_over_0_5": 0.5960108506730466,
+        "away_under_0_5": 0.4039891493269534,
+        "away_over_1_5": 0.23040964514740314,
+        "away_under_1_5": 0.7695903548525969,
+        "away_over_2_5": 0.06441860813857493,
+        "away_under_2_5": 0.9355813918614251
+      },
+      "asian_handicap": {
+        "home_minus_1_5": {
+          "side": "home",
+          "line": -1.5,
+          "win": 0.17038770215468665,
+          "push": 0.0,
+          "loss": 0.8296122978453134
+        },
+        "home_minus_1_0": {
+          "side": "home",
+          "line": -1.0,
+          "win": 0.17038770215468668,
+          "push": 0.23606960396824217,
+          "loss": 0.5935426938770711
+        },
+        "home_minus_0_5": {
+          "side": "home",
+          "line": -0.5,
+          "win": 0.4064573061229289,
+          "push": 0.0,
+          "loss": 0.5935426938770711
+        },
+        "home_plus_0_0": {
+          "side": "home",
+          "line": 0.0,
+          "win": 0.4064573061229289,
+          "push": 0.3031309502448176,
+          "loss": 0.2904117436322535
+        },
+        "home_plus_0_5": {
+          "side": "home",
+          "line": 0.5,
+          "win": 0.7095882563677465,
+          "push": 0.0,
+          "loss": 0.2904117436322535
+        },
+        "home_plus_1_0": {
+          "side": "home",
+          "line": 1.0,
+          "win": 0.7095882563677465,
+          "push": 0.18919595514642218,
+          "loss": 0.10121578848583135
+        },
+        "home_plus_1_5": {
+          "side": "home",
+          "line": 1.5,
+          "win": 0.8987842115141687,
+          "push": 0.0,
+          "loss": 0.10121578848583135
+        },
+        "away_minus_1_5": {
+          "side": "away",
+          "line": -1.5,
+          "win": 0.10121578848583135,
+          "push": 0.0,
+          "loss": 0.8987842115141687
+        },
+        "away_minus_1_0": {
+          "side": "away",
+          "line": -1.0,
+          "win": 0.10121578848583136,
+          "push": 0.1891959551464222,
+          "loss": 0.7095882563677465
+        },
+        "away_minus_0_5": {
+          "side": "away",
+          "line": -0.5,
+          "win": 0.2904117436322535,
+          "push": 0.0,
+          "loss": 0.7095882563677465
+        },
+        "away_plus_0_0": {
+          "side": "away",
+          "line": 0.0,
+          "win": 0.2904117436322535,
+          "push": 0.3031309502448176,
+          "loss": 0.4064573061229289
+        },
+        "away_plus_0_5": {
+          "side": "away",
+          "line": 0.5,
+          "win": 0.5935426938770711,
+          "push": 0.0,
+          "loss": 0.4064573061229289
+        },
+        "away_plus_1_0": {
+          "side": "away",
+          "line": 1.0,
+          "win": 0.5935426938770711,
+          "push": 0.23606960396824217,
+          "loss": 0.17038770215468668
+        },
+        "away_plus_1_5": {
+          "side": "away",
+          "line": 1.5,
+          "win": 0.8296122978453134,
+          "push": 0.0,
+          "loss": 0.17038770215468665
+        }
+      },
+      "correct_scores": [
+        {
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.14661014549382903
+        },
+        {
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.13401843058157095
+        },
+        {
+          "home_goals": 0,
+          "away_goals": 0,
+          "probability": 0.13077940713418806
+        },
+        {
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.11734737051879046
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.08350214862640239
+        },
+        {
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.07542240090395573
+        }
+      ],
+      "grid_max_goals": [
+        12,
+        12
+      ],
+      "grid_truncated_and_renormalized": true
+    },
+    "screen_markets": [
+      {
+        "key": "away_over_0_5",
+        "probability": 0.5960108506730466,
+        "model_range": {
+          "spread": 0.042583305353412926
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_over_1_5",
+        "probability": 0.23040964514740314,
+        "model_range": {
+          "spread": 0.0386158438802634
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_over_2_5",
+        "probability": 0.06441860813857493,
+        "model_range": {
+          "spread": 0.017528753480609796
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_under_0_5",
+        "probability": 0.4039891493269534,
+        "model_range": {
+          "spread": 0.042583305353412926
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_under_1_5",
+        "probability": 0.7695903548525969,
+        "model_range": {
+          "spread": 0.0386158438802634
+        },
+        "conditional": false
+      },
+      {
+        "key": "away_under_2_5",
+        "probability": 0.9355813918614251,
+        "model_range": {
+          "spread": 0.017528753480609782
+        },
+        "conditional": false
+      },
+      {
+        "key": "btts_no",
+        "probability": 0.595972851155547,
+        "model_range": {
+          "spread": 0.010890822853498072
+        },
+        "conditional": false
+      },
+      {
+        "key": "btts_yes",
+        "probability": 0.40402714884445284,
+        "model_range": {
+          "spread": 0.010890822853497961
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_over_0_5",
+        "probability": 0.6772368910372182,
+        "model_range": {
+          "spread": 0.02782255986417559
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_over_1_5",
+        "probability": 0.3125444284070336,
+        "model_range": {
+          "spread": 0.03147138881016892
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_over_2_5",
+        "probability": 0.10621044479281817,
+        "model_range": {
+          "spread": 0.01780799583052657
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_under_0_5",
+        "probability": 0.3227631089627818,
+        "model_range": {
+          "spread": 0.02782255986417559
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_under_1_5",
+        "probability": 0.6874555715929664,
+        "model_range": {
+          "spread": 0.031471388810168976
+        },
+        "conditional": false
+      },
+      {
+        "key": "home_under_2_5",
+        "probability": 0.8937895552071818,
+        "model_range": {
+          "spread": 0.017807995830526502
+        },
+        "conditional": false
+      },
+      {
+        "key": "over_1_5",
+        "probability": 0.6052630768531923,
+        "model_range": {
+          "spread": 0.003741904399987561
+        },
+        "conditional": false
+      },
+      {
+        "key": "over_2_5",
+        "probability": 0.334020040271542,
+        "model_range": {
+          "spread": 0.005208414860458976
+        },
+        "conditional": false
+      },
+      {
+        "key": "over_3_5",
+        "probability": 0.1500821435646152,
+        "model_range": {
+          "spread": 0.00354089536641064
+        },
+        "conditional": false
+      },
+      {
+        "key": "under_1_5",
+        "probability": 0.39473692314680775,
+        "model_range": {
+          "spread": 0.003741904399987561
+        },
+        "conditional": false
+      },
+      {
+        "key": "under_2_5",
+        "probability": 0.665979959728458,
+        "model_range": {
+          "spread": 0.005208414860458976
+        },
+        "conditional": false
+      },
+      {
+        "key": "under_3_5",
+        "probability": 0.8499178564353849,
+        "model_range": {
+          "spread": 0.003540895366410668
+        },
+        "conditional": false
+      }
+    ],
+    "frozen_screen": {
+      "status": "RESEARCH_SCREEN_ONLY",
+      "candidate": {
+        "market": "away_under_2_5",
+        "probability": 0.9355813918614251,
+        "model_disagreement": 0.017528753480609782,
+        "minimum_hypothetical_scenario_probability": null
+      },
+      "candidates_considered": 3,
+      "expert_pick": false,
+      "historical_reliability": "NOT_ESTABLISHED_FOR_THIS_SELECTION_POLICY",
+      "calibration": "NOT_VERIFIED",
+      "note": "80% is an uncalibrated screening threshold, NOT a measured win rate. Historical out-of-sample and forward testing are required before endorsement."
+    },
+    "screen_policy_version": "intelligence_selection.screen_outlook_default_80pct_10pct_spread",
+    "snapshot_id": "953aface8164dc0cfde6842e"
   }
 ]
